@@ -1,0 +1,50 @@
+/* RESET BÁSICO */
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    text-decoration: none; 
+    list-style: none;
+    color: white;
+}
+
+/* CUERPO Y FONDO GENERAL */
+body {
+    background-color: #0a0e1a; /* El azul oscuro espacial */
+    overflow-x: hidden; /* Evita el scroll horizontal molesto */
+}
+
+/* ESTRUCTURA DEL HERO */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    align-items: center;
+    min-height: 100vh;
+    padding: 0 8%;
+    gap: 2rem;
+    background: linear-gradient(245.59deg, #31494e 0%, #131313 75%);
+}
+
+.hero-img img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border: 8px solid black;
+}
+
+/* 
+@media (max-width: 768px) {
+    .hero {
+        grid-template-columns: 1fr; 
+        text-align: center;
+        padding-top: 80px;
+    }
+    
+    .hero-img img {
+        max-width: 250px;
+        margin: 0 auto;
+    }
+}
+
+*/
