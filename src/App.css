@@ -1,50 +1,88 @@
-/* RESET BÁSICO */
-* {
-    box-sizing: border-box;
-    padding: 0;
-    margin: 0;
-    font-family: sans-serif;
-    text-decoration: none; 
-    list-style: none;
-    color: white;
+
+:root {
+  --fondo: #050505;
+  --purpura: #aa367c;
+  --blanco: #ffffff;
 }
 
-/* CUERPO Y FONDO GENERAL */
 body {
-    background-color: #0a0e1a; /* El azul oscuro espacial */
-    overflow-x: hidden; /* Evita el scroll horizontal molesto */
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--fondo);
+  color: var(--blanco);
 }
 
-/* ESTRUCTURA DEL HERO */
+.app-container {
+  min-height: 100vh;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 10%;
+  position: fixed;
+  width: 80%;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links li {
+  cursor: pointer;
+  opacity: 0.7;
+  transition: 0.3s;
+}
+
+.nav-links li:hover {
+  opacity: 1;
+  text-shadow: 0 0 10px var(--blanco);
+}
+
+/* BOTÓN "Conectar" */
+.btn-connect {
+  background: transparent;
+  color: var(--blanco);
+  border: 1px solid var(--blanco);
+  padding: 10px 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-connect:hover {
+  background: var(--blanco);
+  color: var(--fondo);
+}
+
+/* SECCIÓN HERO (SAPO) */
 .hero {
-    display: grid;
-    grid-template-columns: 1fr 1fr; 
-    align-items: center;
-    min-height: 100vh;
-    padding: 0 8%;
-    gap: 2rem;
-    background: linear-gradient(245.59deg, #31494e 0%, #131313 75%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 150px 10% 50px; /* Espacio entre el navbar */
 }
 
-.hero-img img {
-    width: 100%;
-    max-width: 400px;
-    height: auto;
-    border: 8px solid black;
+.hero-content {
+  max-width: 600px;
 }
 
-/* 
-@media (max-width: 768px) {
-    .hero {
-        grid-template-columns: 1fr; 
-        text-align: center;
-        padding-top: 80px;
-    }
-    
-    .hero-img img {
-        max-width: 250px;
-        margin: 0 auto;
-    }
+.welcome-tag {
+  background: linear-gradient(90deg, rgba(170, 54, 124, 0.5), rgba(74, 47, 189, 0.5));
+  padding: 8px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  display: inline-block;
 }
 
-*/
+h1 {
+  font-size: 4rem;
+  margin: 1rem 0;
+}
