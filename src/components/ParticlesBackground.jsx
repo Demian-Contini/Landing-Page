@@ -25,7 +25,7 @@ const ParticlesBackground = () => {
       },
     },
     particles: {
-      color: { value: "#00ffc3" }, // Color neón de tus bordes
+      color: { value: "#00ffc3" }, // Color neón
       links: {
         color: "#00ffc3",
         distance: 150,

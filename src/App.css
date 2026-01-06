@@ -31,21 +31,143 @@ body {
   top: 0;
   left: 0;
   width: 100%;
-  height: 80px;
-  padding: 0 10%;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 0.8rem 15px 0.8rem 5%;
   z-index: 1000;
-
-  background: rgba(0, 0, 0, 0.25);
+  
+  /* Efecto Glassmorphism */
+  background: rgba(2, 6, 23, 0.7); 
   backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 210, 255, 0.1);
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 2px;
+  cursor: pointer;
+  /* El logo también puede tener un toque de tu gradiente */
+  background: linear-gradient(90deg, #ffffff, #00d2ff);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.nav-logo-img {
+  height: 3.4rem;
+  width: auto;
+  display: block;
+  object-fit: contain;
+
+  transition: height 0.3s ease;
 }
 
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 2rem;
+  gap: 2.5rem;
+}
+
+.nav-links li {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  position: relative; 
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Efecto de subrayado */
+.nav-links li::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: #00d2ff;
+  box-shadow: 0 0 10px #00d2ff;
+  transition: width 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: #00d2ff;
+}
+
+.nav-links li:hover::after {
+  width: 100%; /* La línea crece al pasar el mouse */
+}
+
+/* ================= Boton Hamburguesa ================= */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+  z-index: 1100;
+  width: 30px;
+  padding: 10px;
+}
+
+.bar {
+  display: block;
+  width: 25px;
+  height: 3px;
+  background-color: #ffffff;
+  transition: all 0.3s ease;
+  border-radius: 2px;
+}
+
+/* ================= RESPONSIVE NAVBAR | MENÚ HAMB ================= */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0.8rem 16px;
+  }
+
+  .hamburger {
+    margin: 0; 
+    padding: 0; 
+    display: flex; 
+    margin-right: -2px;
+}
+
+  /* Animación de la hamburguesa*/
+.hamburger.active .bar:nth-child(2) { 
+  opacity: 0; 
+  transform: translateX(-20px); 
+}
+
+.hamburger.active .bar:nth-child(1) { 
+  transform: translateY(8px) rotate(45deg);
+  background-color: #00d2ff; 
+}
+
+.hamburger.active .bar:nth-child(3) { 
+  transform: translateY(-8px) rotate(-45deg);
+  background-color: #00d2ff;
+}
+  .nav-links {
+    position: fixed;
+    right: -100%; /* Empieza fuera de la pantalla */
+    top: 0;
+    flex-direction: column;
+    background: rgba(2, 6, 23, 0.95);
+    backdrop-filter: blur(15px);
+    width: 70%;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s ease-in-out;
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.5);
+  }
+
+  .nav-links.open {
+    right: 0; /* Entra a la pantalla */
+  }
 }
 
 /* ================= SECCION HERO ================= */
@@ -200,7 +322,7 @@ h1 {
 
 /* ================= RESPONSIVE ================= */
 
-@media (max-width: 900px) {
+@media (max-width: 768px) {
   .hero {
     flex-direction: column;
     text-align: center;
@@ -217,9 +339,15 @@ h1 {
   .hero-image {
     margin-top: 2rem;
   }
+  .welcome-tag {
+   margin-top: 20px;
+  }
+  .nav-logo-img {
+  height: 2.7rem;
+}
 }
 
-/* ================= Bordes ================= */
+/* ================= Bordes ayuda ================= */
 /*
 * {
   outline: 1px solid rgba(255, 0, 0, 0.15);
