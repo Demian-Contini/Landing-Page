@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import NavBar from './components/NavBar';
 import Hero from './components/Hero';
+import ParticlesBackground from './components/ParticlesBackground';
 import './App.css';
 
 function App() {
@@ -8,6 +9,7 @@ function App() {
 
   return (
     <div className="app-container">
+      <ParticlesBackground />
       {/* Ponemos el NavBar al inicio para que sea lo primero en cargar */}
       <NavBar setSeccion={setSeccion} />
 

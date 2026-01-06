@@ -1,22 +1,29 @@
-
 import React from 'react';
 
 const Hero = () => {
   return (
-    <section className="hero">
+    <section className="hero"> 
       <div className="hero-content">
-        <span className="welcome-tag">Bienvenido a mi Portafolio!!</span>
-        <h1>Demian Contini <br /> IT Support | React.js • JavaScript | Full Stack en formación</h1>
+        {/* Etiqueta Estatus */}
+        <span className="welcome-tag">Open to Work</span>
+        
+        <h1>
+          Demian Contini <br /> 
+          <span className="subtitle">IT Support | React.js • JavaScript</span>
+        </h1>
+
         <p>
-          Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
-          Lorem Ipsum has been the industry's standard dummy text ever since the 1500s.
+          Especialista en soporte técnico y desarrollador Full Stack en formación. 
+          Enfocado en crear interfaces modernas con React y soluciones eficientes.
         </p>
+
         <button className="btn-connect-hero">
           Conectar <span className="arrow">→</span>
         </button>
       </div>
+
       <div className="hero-image">
-        <img src="../src/assets/Sapo.png" alt="Sapo" />
+        <img src="../src/assets/Sapo.png" alt="Sapo programador" />
       </div>
     </section>
   );
