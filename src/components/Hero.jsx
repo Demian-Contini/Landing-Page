@@ -1,4 +1,5 @@
 import React from 'react';
+import fotoPerfil from '../assets/fotoperfil.png';
 
 const Hero = () => {
   return (
@@ -23,7 +24,7 @@ const Hero = () => {
       </div>
 
       <div className="hero-image">
-        <img src="../src/assets/FtoPerfiL.png" alt="Foto de Perfil" />
+      <img src={fotoPerfil} alt="Foto de Perfil" />
       </div>
     </section>
   );

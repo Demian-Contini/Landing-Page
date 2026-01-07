@@ -50,7 +50,6 @@ body {
   color: #ffffff;
   letter-spacing: 2px;
   cursor: pointer;
-  /* El logo también puede tener un toque de tu gradiente */
   background: linear-gradient(90deg, #ffffff, #00d2ff);
   background-clip: text;
   -webkit-text-fill-color: transparent;

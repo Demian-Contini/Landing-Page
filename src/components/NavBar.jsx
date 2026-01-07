@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import logoImg from '../assets/LogoDTC3.png';
+import logoImg from '../assets/logodtc.png';
 
 const NavBar = ({ setSeccion }) => {
   const [isOpen, setIsOpen] = useState(false);
